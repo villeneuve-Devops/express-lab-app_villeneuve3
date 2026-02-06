@@ -3,7 +3,7 @@ set -eu
 
 # -------- Config --------
 AWS_REGION="${AWS_REGION:-us-east-1}"
-REPO_NAME="${REPO_NAME:-express-t2s-app-repo}"
+REPO_NAME="${REPO_NAME:-express-lab-app-villeneuve3}"
 APP_DIR="${APP_DIR:-$(cd "$(dirname "$0")"/../../app && pwd)}"
 PLATFORM="${PLATFORM:-linux/amd64}"
 TAG="latest"
